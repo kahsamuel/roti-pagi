@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Roti Pagi">
+  <!-- cap hanko merah dengan huruf 朝 (asa = pagi) -->
+  <circle cx="32" cy="32" r="30" fill="#B7282E"/>
+  <circle cx="32" cy="32" r="25.5" fill="none" stroke="#F6F1E7" stroke-width="1.5"/>
+  <text x="32" y="43" text-anchor="middle" font-size="30" font-weight="700" fill="#F6F1E7"
+        font-family="'Shippori Mincho', 'Yu Mincho', 'Hiragino Mincho ProN', 'Noto Serif JP', serif">朝</text>
+</svg>
